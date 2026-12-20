@@ -21,6 +21,16 @@
       ]
     },
     {
+      "identifier": "copper",
+      "dimension": "HAB_COST",
+      "tierValues": [
+        0.95,
+        0.9,
+        0.85,
+        0.8
+      ]
+    },
+    {
       "identifier": "easter",
       "dimension": "INTERNAL_HATCHERY_RATE",
       "tierValues": [
@@ -132,8 +142,8 @@
     }
   ],
   "contractEggMap": {
-    "etched-weights-2026": "silicon",
-    "egg-cond-2026": "ice"
+    "indoor-plumbing-2026": "copper",
+    "advent-calendar-2026": "chocolate"
   },
   "gameVersion": "",
   "provenance": {
