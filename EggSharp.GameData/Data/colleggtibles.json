@@ -143,6 +143,7 @@
   ],
   "contractEggMap": {
     "indoor-plumbing-2026": "copper",
+    "heat-wave-2020": "waterballoon",
     "advent-calendar-2026": "chocolate"
   },
   "gameVersion": "",
