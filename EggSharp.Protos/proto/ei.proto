@@ -1520,6 +1520,7 @@ message LiveConfig {
     }
     
     optional HelpConfig help_config = 5;
+    optional ContractsConfig contracts_config = 6;
     message HelpConfig {
         repeated HowToVideoInfo video_infos = 1;
         message HowToVideoInfo {
@@ -1535,6 +1536,15 @@ message LiveConfig {
             optional string url = 3;
             optional double soul_eggs = 4;
         }
+    }
+
+    message ContractsConfig {
+        message EopContract {
+            optional string id = 1;
+            optional uint32 max_eop = 2;
+        }
+
+        repeated EopContract eop_contracts = 1;
     }
 }
 
